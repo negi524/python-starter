@@ -1,5 +1,5 @@
 [tools]
-python = "3.13"
+uv = "0.13.14"
 
 [tasks.main]
 description = "プログラムを実行する"
